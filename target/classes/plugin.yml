@@ -1,0 +1,22 @@
+name: SOFS
+version: '1.1-sl1-claim_slot'
+main: fr.shoto.sofs.SOFS
+api-version: '1.21'
+commands:
+  activate:
+    description: active la structure
+    usage: /<command>
+  deactivate:
+    description: write on swap
+    usage: /<command>
+  send:
+    description: envoie les blocks
+    usage: /<command>
+  spam:
+    description: write and spam blocks
+    usage: /<command>
+  menu:
+    description: affiche le menu
+    usage: /<command>
+
+
